@@ -14,8 +14,8 @@
 
 <div align="center">
 
-  <a href="https://www.curseforge.com/minecraft/mc-mods/dragons-survival">
-    <img style='height: 125px;' align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=BlackAures1&repo=DragonSurvival&theme=transparent" />
+  <a href="https://github.com/jackraidenph/LibraOmni-1.21.1">
+    <img style='height: 125px;' align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JackRaidenPH&repo=LibraOmni-1.21.1&theme=transparent" />
   </a>
   
   <a href="https://www.curseforge.com/minecraft/mc-mods/buildcraft-rf">
